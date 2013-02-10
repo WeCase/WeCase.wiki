@@ -42,6 +42,7 @@ class Main:
 # your code...
 ```
 
+`WeCase -- Linux Sina Weibo Client` 可以换成对特定某个模块的简介；`Tom Li` 应替换为你的真实姓名，就像 Linux 内核中的 _sign-off_ 那样。
 ## 关于 Python 版本的问题
 在现阶段，本项目使用 Python 2.7 开发，这可能在未来会改变 —— 如果 Python SDK 被移植到 Python 3。Python 3 处理中文编码有巨大的优势，而 Python 2.7 则需要不断进行编码转换，甚至作者 Guido 也承认了这个设计缺陷。
 
