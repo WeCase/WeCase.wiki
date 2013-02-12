@@ -46,4 +46,6 @@ class Main:
 ## 关于 Python 版本的问题
 在现阶段，本项目使用 Python 2.7 开发，这可能在未来会改变 —— 如果 Python SDK 被移植到 Python 3。Python 3 处理中文编码有巨大的优势，而 Python 2.7 则需要不断进行编码转换，甚至作者 Guido 也承认了这个设计缺陷。
 
+PyQt 也有同样的问题。处理数据时，也要不断的在 Python 的 `string` 和 Qt 的 `QString`；Python 的 `list` 和 Qt 的 `StringList` 之间不停转换。而 Python 3 则会自动映射数据类型，无需转换。
+
 不过，我希望在现阶段，不要使用任何 Python 3，以便降低之后开发的难度。
