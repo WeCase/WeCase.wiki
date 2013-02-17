@@ -12,10 +12,12 @@
 3. `src` - 主要的源代码所在地
 4. `ui`  - Qt Designer 生成的 `.ui` 文件
 
-值得注意的是，`ui` 文件夹仅仅用来收录 Qt Designer 生成的文件。至于 `pynic` 生成的程序运行时需要的界面文件，要放置在 `src` 下。命名标准是：`LoginWindow.ui` -> `LoginWindow_ui.py`。由于自动生成的界面文件随时可能丢失，所以严禁对其进行修改。
+值得注意的是，`ui` 文件夹仅仅用来收录 Qt Designer 生成的文件。至于 `pyuic` 生成的程序运行时需要的界面文件，要放置在 `src` 下。命名标准是：`LoginWindow.ui` -> `LoginWindow_ui.py`。由于自动生成的界面文件随时可能丢失，所以严禁对其进行修改。
+
+使用 `pyrcc` 将qrc文件转换为程序时，同样遵循上述规则。命名标准是：`wecase.qrc` -> `wecase_rc.py`。
 
 ## 编码规范
-本项目使用 [PEP8](http://www.python.org/dev/peps/pep-0008/) 作为编码规范。我们建议所有代码经过提交之前，要经过 PEP8 检查器的检查（`pynic` 生成的代码除外），保证错误尽可能少。
+本项目使用 [PEP8](http://www.python.org/dev/peps/pep-0008/) 作为编码规范。我们建议所有代码经过提交之前，要经过 PEP8 检查器的检查（`pyuic` 和 `pyrcc` 生成的代码除外），保证错误尽可能少。
 
 然而，PyQt 的风格有时会与 PEP8 有冲突（如大小写规范），这时请以 PyQt 的惯用风格为准。
 这样做的原因，参见 [PEP8 and PyQt, how to reconcile](http://stackoverflow.com/questions/3647518/pep8-and-pyqt-how-to-reconcile)。
