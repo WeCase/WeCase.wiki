@@ -47,7 +47,10 @@
         * X 错误：`print("Hello, world!")#test print()`
         * X 错误：`print("Hello, world!")# test print()`
         * X 错误：`print("Hello, world!") # test print()`
-        * O 正确：`print("Hello, world!")  # test print()`
+        * O 正确：在代码与 `#` 之间添加两个空格，在 `#` 与注释之间添加一个空格：
+```
+print("Hello, world!")  # test print()
+```
 
 我希望本项目的头部应当是统一的，如下示范：
 ```
