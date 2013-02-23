@@ -22,6 +22,16 @@
 然而，PyQt 的风格有时会与 PEP8 有冲突（如大小写规范），这时请以 PyQt 的惯用风格为准。
 这样做的原因，参见 [PEP8 and PyQt, how to reconcile](http://stackoverflow.com/questions/3647518/pep8-and-pyqt-how-to-reconcile)。
 
+## PEP8 检查器
+我推荐使用 `pep8` 作为 PEP8 检查器，同时使用 `pyflakes` 作为程序正确性的参考。以上两款工具一般都包括在了发行版的软件仓库中，可以直接使用类似 `apt-get` 或 `emerge` 的软件包管理命令安装，若没有，请到 Python 站点上下载。
+
+安装后，即可通过输入 `pep8 文件.py` 和 `pyflakes 文件.py` 进行检查。
+
+* 避免过度检查 - PEP8 有些标准是没有必要的，PEP8 自己也说：
+  > When applying the rule would make the code less readable, even for someone who is used to reading code that follows the rules.
+
+  我推荐使用 `pep8 wecase.py | grep -v "E221\|E501"` 来忽略 PEP8 中过分且容易引起误判的 `E221` 和 `E501`。
+
 ### 细节
 除了标准的 PEP8 之外，有两个我希望在本项目中强调的规范。
 
