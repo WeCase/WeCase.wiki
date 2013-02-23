@@ -28,6 +28,16 @@
 1. Shebang - 应为 `#!/usr/bin/env python2`，而不是 `#!/usr/bin/env python` 或 `#!/usr/bin/python`。这样可以减少多版本 Python 带来的问题。
 2. 编码标识符 - 统一为 `# -*- coding: UTF-8 -*-`，这种风格比较醒目，也最常用。
 3. Vim 的 Modeline - `# vim: tabstop=8 expandtab shiftwidth=4 softtabstop=4`，这样可以使缩进自动遵循 PEP8 的标准。
+4. 避免莫名其妙的空格，比如说文件末尾来个空行，明明是空行，里面还有空格，Vim 使用者可以将 `autocmd BufWritePre *.py :%s/\s\+$//e` 加入 `~/.vimrc` 中，自动清除空格。
+5. 注释守则
+    1. 单行注释
+        * X 错误：`#fetch image`
+        * O 正确：`# fetch image`
+    2. 内联注释
+        * X 错误：`print("Hello, world!")#test print()`
+        * X 错误：`print("Hello, world!")# test print()`
+        * X 错误：`print("Hello, world!") # test print()`
+        * O 正确：`print("Hello, world!")  # test print()`
 
 我希望本项目的头部应当是统一的，如下示范：
 ```
