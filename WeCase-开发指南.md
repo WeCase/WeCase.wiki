@@ -14,7 +14,7 @@
 
 值得注意的是，`ui` 文件夹仅仅用来收录 Qt Designer 生成的文件。至于 `pyuic` 生成的程序运行时需要的界面文件，要放置在 `src` 下。命名标准是：`LoginWindow.ui` -> `LoginWindow_ui.py`。由于自动生成的界面文件随时可能丢失，所以严禁对其进行修改。
 
-使用 `pyrcc` 将qrc文件转换为程序时，同样遵循上述规则。命名标准是：`wecase.qrc` -> `wecase_rc.py`。
+使用 `pyrcc` 将 qrc 文件转换为程序时，同样遵循上述规则。命名标准是：`wecase.qrc` -> `wecase_rc.py`。
 
 ## 编码规范
 本项目使用 [PEP8](http://www.python.org/dev/peps/pep-0008/) 作为编码规范。我们建议所有代码经过提交之前，要经过 PEP8 检查器的检查（`pyuic` 和 `pyrcc` 生成的代码除外），保证错误尽可能少。
@@ -38,7 +38,7 @@
 1. Shebang - 应为 `#!/usr/bin/env python2`，而不是 `#!/usr/bin/env python` 或 `#!/usr/bin/python`。这样可以减少多版本 Python 带来的问题。
 2. 编码标识符 - 统一为 `# -*- coding: UTF-8 -*-`，这种风格比较醒目，也最常用。
 3. Vim 的 Modeline - `# vim: tabstop=8 expandtab shiftwidth=4 softtabstop=4`，这样可以使缩进自动遵循 PEP8 的标准。
-4. 避免莫名其妙的空格，比如说文件末尾来个空行，明明是空行，里面还有空格，Vim 使用者可以将 `autocmd BufWritePre *.py :%s/\s\+$//e` 加入 `~/.vimrc` 中，自动清除空格。
+4. 避免莫名其妙的空格 - 比如说文件末尾来个空行，明明是空行，里面还有空格，Vim 使用者可以将 `autocmd BufWritePre *.py :%s/\s\+$//e` 加入 `~/.vimrc` 中，自动清除空格。
 5. 注释守则
     1. 单行注释
         * X 错误：`#fetch image`
