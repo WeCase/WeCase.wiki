@@ -33,7 +33,7 @@
 # vim: tabstop=8 expandtab shiftwidth=4 softtabstop=4
 
 # WeCase -- Linux Sina Weibo Client
-# Copyright (C) 2013 Tom Li
+# Copyright (C) 2013 The WeCase Authors.
 # License: GPL v3 or later.
 
 
@@ -41,7 +41,7 @@ class Main:
 # your code...
 ```
 
-`WeCase -- Linux Sina Weibo Client` 可以换成对特定模块的介绍；`Tom Li` 应该替换为你的真实姓名，就像 Linux 内核中的 _sign-off_ 一样。
+`WeCase -- Linux Sina Weibo Client` 可以换成对特定模块的介绍。
 
 ## 关于 Python 版本的问题
 Python 3.2 以上为官方支持。
