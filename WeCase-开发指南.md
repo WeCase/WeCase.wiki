@@ -3,14 +3,18 @@
 2. PyQt 4
 3. 新浪微博 Python SDK（WeCase Python 3 移植版本）
 4. Git
-5. 一款 PEP8 检查器，如 `pep8` 和 `pyflakes`
+5. 使用 `pep8` 检查编码规范，使用 `pyflakes` 检查明显的错误。
 6. 一个顺手的编辑器，Vim 是官方支持的
 
 ## 目录规范
 1. `doc` - 与项目有关的文档
-2. `sdk` - 新浪微博 Python SDK 的一份拷贝
+2. `sdk` - 新浪微博 Python SDK 的一份拷贝，指向 WeCase/sinaweibopy 的 Submodule
 3. `src` - 主要的源代码所在地
-4. `ui`  - Qt Designer 生成的 `.ui` 文件
+4. `locale` - 语言翻译文件
+5. `res`  - 程序资源文件
+    * `ui` - Qt Designer 生成的 `.ui` 文件
+    * `img` - 程序运行时所需图片
+为了使用方便，目录中这些目录可以互相进行符号链接。
 
 值得注意的是，`ui` 文件夹仅仅用来收录 Qt Designer 生成的文件。至于 `pynic` 生成的程序运行时需要的界面文件，要放置在 `src` 下。命名标准是：`LoginWindow.ui` -> `LoginWindow_ui.py`。由于自动生成的界面文件随时可能丢失，所以严禁对其进行修改。
 
