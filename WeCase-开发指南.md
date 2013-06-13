@@ -33,6 +33,15 @@
 然而，PyQt 的风格有时会与 PEP8 有冲突（如大小写规范），这时请以 PyQt 的惯用风格为准。
 这样做的原因，参见 [PEP8 and PyQt, how to reconcile](http://stackoverflow.com/questions/3647518/pep8-and-pyqt-how-to-reconcile)。
 
+### 变量命名
+在命名 Qt 部件时，请参考：
+
+```
+QTextEdit *userNameEdit = new QTextEdit(this);
+QListView *userListView = new QListView(this);
+QPushButton *userClearButton = new QPushButton(this);
+```
+
 ### 细节
 除了标准的 PEP8 之外，有两个我希望在本项目中强调的规范。
 
