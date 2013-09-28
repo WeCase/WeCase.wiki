@@ -28,7 +28,7 @@
 贡献者们做贡献时，应该在功能分支完成，并且发送合并入开发分支的 Pull Request，详细阐述特性，进行**绝对**不会有争议的修改时，时可以直接并入。
 
 ## 编码规范
-本项目使用 [PEP8](http://www.python.org/dev/peps/pep-0008/) 作为编码规范。我们建议所有代码经过提交之前，要经过 PEP8 检查器的检查（`pynic` 生成的代码除外），保证错误尽可能少。
+本项目使用 [PEP8](http://www.python.org/dev/peps/pep-0008/) 作为编码规范。我们建议所有代码经过提交之前，要经过 PEP8 检查器的检查（`pyuic` 生成的代码除外），保证错误尽可能少。
 
 然而，PyQt 的风格有时会与 PEP8 有冲突（如大小写规范），这时请以 PyQt 的惯用风格为准。
 这样做的原因，参见 [PEP8 and PyQt, how to reconcile](http://stackoverflow.com/questions/3647518/pep8-and-pyqt-how-to-reconcile)。
