@@ -36,4 +36,4 @@ WeCase 是一个标准的 Autotools 程序，可以按照常规的构建方法�
 
 `--with-pkgprovider=ORGANIZATION` 可指定包的提供者 —— 我们时常会在软件的“关于”处看到“此版本由 Fedora Linux 供应”，比如 LibreOffice —— 这个选项就是为了起到这样的效果。我们建议打包者将其设置为发行版的名称或发行组织的名称，与其它的软件保持一致。
 
-而 `--with-bugurl=URL` 可指定 Bug Tracker 的地址 —— 正如我们时常看到，如 GCC **For bug reporting instructions, please see: <https://bugs.gentoo.org/>.** 中的 Bug Tracker 并非上游而是发行版自己的一样 —— 但我们不建议打包者对其进行设置，WeCase 处于初期开发阶段，我们希望所有的 Bug 都会直接反馈到上游。此选项为有特殊需求的发行版或打包者，以及未来的开发预留。
+而 `--with-bugurl=URL` 可指定 Bug Tracker 的地址 —— 正如我们时常看到，如 GCC *For bug reporting instructions, please see: <https://bugs.gentoo.org/>.* 中的 Bug Tracker 并非上游而是发行版自己的一样 —— 但我们不建议打包者对其进行设置，WeCase 处于初期开发阶段，我们希望所有的 Bug 都会直接反馈到上游。此选项为有特殊需求的发行版或打包者，以及未来的开发预留。
