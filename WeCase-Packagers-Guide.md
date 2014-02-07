@@ -25,9 +25,9 @@
 
 值得打包者注意的是，虽然它们仅仅是 WeCase 的运行时依赖，但是 WeCase 使用了来自 Qt 的开发工具来生成资源文件，包括但不限于 `pyrcc4` 和 `pyuic4`，因此，它们也是 WeCase 的编译时依赖。另外，有些发行版将 Qt 和 PyQt 的实用工具单独打包发行，需要进行安装。
 
-WeCase 目前没有使用 Phonon, QML (Qt Declarative / Qt Quick), QWebkit，因此，对于软件包拆分更细的发行版打包者，不需要让 WeCase 依赖以上组件。
+WeCase 目前没有使用 [Phonon](http://phonon.kde.org/), [QML](http://qt-project.org/doc/qt-5.0/qtqml/qtqml-index.html) (Qt Declarative / Qt Quick), [QWebkit](http://qt-project.org/wiki/QtWebKit)，因此，对于软件包拆分更细的发行版打包者，不需要让 WeCase 依赖以上组件。
 
-另外，已知在 ArchLinux 上，Qt 4 / PyQt 4 的实用工具按照 ArchLinux 的 Qt 4 / Qt 5 并行原则，都被增加了 `qt4` 的后缀，导致程序无法正常编译，我们正在解决。
+另外，已知在 [ArchLinux](https://www.archlinux.org/) 上，Qt 4 / PyQt 4 的实用工具按照 ArchLinux 的 [Qt 4 / Qt 5 并行原则](https://wiki.archlinux.org/index.php/Qt#Installation)，都被增加了 `qt4` 的后缀，导致程序无法正常编译，我们正在解决。
 
 
 # 主程序
