@@ -5,7 +5,7 @@
 * [notify2](https://pypi.python.org/pypi/notify2)
 
 ## sinaweibopy3
-[sinaweibopy3](https://github.com/WeCase/sinaweibopy) 是 WeCase Project 独立维护的 [sinaweibopy](https://github.com/michaelliao/sinaweibopy) 分支，而不是它的 v3 版本。项目名称和原项目不同，导入时的名称也不同，是 `import weibo3` 而不是 `import weibo`；它可且只可在 Python 3.2 及更高版本运行。
+[sinaweibopy3](https://github.com/WeCase/sinaweibopy) 是 WeCase Project 独立维护的 [sinaweibopy](https://github.com/michaelliao/sinaweibopy) 分支，而不是它的 v3 版本，请不要将其混淆。本项目名称和原项目不同，导入时的名称也不同，是 `import weibo3` 而不是 `import weibo`；它可且只可在 Python 3.2 及更高版本运行。
 
 它采用 Python 标准的 [Distutils](http://docs.python.org/3/library/distutils.html) 进行分发，而 WeCase 使用 Autotools，如果在打包时混用两种构建系统会出现困难；它采用 Apache 2 许可证，兼容但不同于 WeCase 的 GPLv3+，捆绑可能会出现一些争议。
 
