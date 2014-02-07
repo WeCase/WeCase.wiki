@@ -32,7 +32,7 @@ WeCase 目前没有使用 [Phonon](http://phonon.kde.org/), [QML](http://qt-proj
 
 # 主程序
 
-WeCase 是一个标准的 Autotools 程序，可以按照常规的构建方法构建，但有几点需要注意。
+WeCase 是一个纯 Python 程序，没有包括任何的 C 代码或其它静态代码，但由于 WeCase 需要一定的灵活性和便利性，因此采用了预处理技术和 Autotools。它使用标准的 Autotools 程序，可以按照常规的构建方法构建，但有几点需要注意。
 
 * 请在独立目录下构建
 * 请注意 Autotools 的版本
