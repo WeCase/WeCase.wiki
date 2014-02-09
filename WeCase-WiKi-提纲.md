@@ -1,6 +1,3 @@
-WeCase WiKi 提纲
-==========
-
 ## WeCase 项目简介 ##
 
 * WeCase 是关于什么的
