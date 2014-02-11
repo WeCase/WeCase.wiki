@@ -1,5 +1,6 @@
 # 依赖关系
 
+* [Python 3.2+](http://www.python.org/download/releases/3.3.4/)
 * [sinaweibopy3](https://github.com/WeCase/sinaweibopy)
 * [Qt](http://qt-project.org/) 4 / [PyQt](http://www.riverbankcomputing.co.uk/software/pyqt/intro) 4
 * [notify2](https://pypi.python.org/pypi/notify2)
