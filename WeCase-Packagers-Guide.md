@@ -28,7 +28,7 @@
 
 WeCase 目前没有使用 [Phonon](http://phonon.kde.org/), [QML](http://qt-project.org/doc/qt-5.0/qtqml/qtqml-index.html) (Qt Declarative / Qt Quick), [QWebkit](http://qt-project.org/wiki/QtWebKit)，因此，对于软件包拆分更细的发行版打包者，不需要让 WeCase 依赖以上组件。
 
-另外，已知在 [ArchLinux](https://www.archlinux.org/) 上，Qt 4 / PyQt 4 的实用工具按照 ArchLinux 的 [Qt 4 / Qt 5 并行原则](https://wiki.archlinux.org/index.php/Qt#Installation)，都被增加了 `qt4` 的后缀，导致程序无法正常编译，我们正在解决。
+另外，已知在 [ArchLinux](https://www.archlinux.org/) 上，Qt 4 / PyQt 4 的实用工具按照 ArchLinux 的 [Qt 4 / Qt 5 并行原则](https://wiki.archlinux.org/index.php/Qt#Installation)，都被增加了 `qt4` 的后缀，导致 WeCase 0.06 Beta 4 无法正常编译。该问题应该已经在 WeCase 0.06 Beta 5 中解决。
 
 
 # 主程序
