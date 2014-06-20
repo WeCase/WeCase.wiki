@@ -62,6 +62,6 @@ WeCase 是一个纯 Python 程序，没有包括任何的 C 代码或其它静�
 
 打包者可以参考 *gentoo-zh* 源对于 WeCase 的 ebuild 稳定版构建脚本。
 
-* [net-misc/WeCase](https://github.com/microcai/gentoo-zh/blob/master/net-misc/WeCase/WeCase-0.06_beta4.ebuild)
-* [dev-python/sinaweibopy3](https://github.com/microcai/gentoo-zh/blob/master/dev-python/sinaweibopy3/sinaweibopy3-1.1.2.ebuild)
+* [net-misc/WeCase](https://github.com/microcai/gentoo-zh/blob/master/net-misc/WeCase/WeCase-0.06_beta7.ebuild)
+* [dev-python/sinaweibopy3](https://github.com/microcai/gentoo-zh/blob/master/dev-python/sinaweibopy3/sinaweibopy3-1.1.3.ebuild)
 * [dev-python/notify2](https://github.com/microcai/gentoo-zh/blob/master/dev-python/notify2/notify2-0.3-r1.ebuild)
