@@ -48,7 +48,7 @@ WeCase 是一个纯 Python 程序，没有包括任何的 C 代码或其它静�
 
 ## 请注意 Autotools 的版本
 
-由于平台采用的 Autotools 版本参差不齐，我们后退取舍，使用 Autotools 1.11 (aclocal 1.11 / automake 1.11)，如果此版本对于你的发行版来说太旧，可以对其进行 `autoreconf` 的处理，以便生成新的 Autotools 文件和脚本。
+由于平台采用的 Autotools 版本参差不齐，我们后退取舍，使用 Autotools 1.11 (aclocal 1.11 / automake 1.11)，如果此版本对于你的发行版来说太旧，可以对其进行 `autoreconf` 的处理，以便生成新的 Autotools 文件和脚本，代码树内已经备有一个 `./bootstrap.sh` 专门用来做这个。
 
 ## 请留意附加配置选项，设置 `pkgprovider`
 
