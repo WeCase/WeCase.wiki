@@ -1,18 +1,15 @@
 # 依赖关系
 
 * [Python 3.2+](http://www.python.org/download/releases/3.3.4/)
-* [sinaweibopy3](https://github.com/WeCase/sinaweibopy)
+* [pycurl](https://github.com/pycurl/pycurl)
 * [Qt](http://qt-project.org/) 4 / [PyQt](http://www.riverbankcomputing.co.uk/software/pyqt/intro) 4
+* [rpweibo](https://github.com/WeCase/rpweibo)
 * [notify2](https://pypi.python.org/pypi/notify2)
 
-## sinaweibopy3
-[sinaweibopy3](https://github.com/WeCase/sinaweibopy) 是 WeCase Project 独立维护的 [sinaweibopy](https://github.com/michaelliao/sinaweibopy) 分支，而不是它的 v3 版本，请不要将其混淆。本项目名称和原项目不同，导入时的名称也不同，是 `import weibo3` 而不是 `import weibo`；它可且只可在 Python 3.2 及更高版本运行。
+## rpweibo
+[rpweibo](https://github.com/WeCase/rpweibo) 是 WeCase Project 开发的微博 API 简易封装层。它采用 Python 标准的 [Distutils](http://docs.python.org/3/library/distutils.html) 进行分发，而 WeCase 使用 Autotools，如果在打包时混用两种构建系统会出现困难。
 
-它采用 Python 标准的 [Distutils](http://docs.python.org/3/library/distutils.html) 进行分发，而 WeCase 使用 Autotools，如果在打包时混用两种构建系统会出现困难；它采用 Apache 2 许可证，兼容但不同于 WeCase 的 GPLv3+，捆绑可能会出现一些争议。
-
-介于以上原因，不宜和 WeCase 捆绑安装，即使只有 WeCase 采用此包，也建议单独打包。同时，为了防止不必要的纠纷，我们也向作者申请了一个[例外豁免](https://github.com/michaelliao/sinaweibopy/issues/20)，允许与 WeCase 主程序进行捆绑，虽然我们不鼓励。
-
-虽然这仅仅是 WeCase 的运行时依赖，但缺少此依赖会导致 WeCase 在配置时出现错误，无法继续。这也是我们更加鼓励独立打包的理由。
+而且虽然这仅仅是 WeCase 的运行时依赖，但缺少此依赖会导致 WeCase 在配置时出现错误，无法继续。因此鼓励独立打包。
 
 ## notify2
 [notify2](https://pypi.python.org/pypi/notify2) 是一个 DBus 通知的 Python 接口。它采用纯 Python 实现，同时兼容 Python 2/3，而且几乎百分之百兼容传统的 [notify-python](http://www.galago-project.org/news/index.php)。
@@ -28,8 +25,9 @@
 
 WeCase 目前没有使用 [Phonon](http://phonon.kde.org/), [QML](http://qt-project.org/doc/qt-5.0/qtqml/qtqml-index.html) (Qt Declarative / Qt Quick), [QWebkit](http://qt-project.org/wiki/QtWebKit)，因此，对于软件包拆分更细的发行版打包者，不需要让 WeCase 依赖以上组件。
 
-另外，已知在 [ArchLinux](https://www.archlinux.org/) 上，Qt 4 / PyQt 4 的实用工具按照 ArchLinux 的 [Qt 4 / Qt 5 并行原则](https://wiki.archlinux.org/index.php/Qt#Installation)，都被增加了 `qt4` 的后缀，导致 WeCase 0.06 Beta 4 无法正常编译。该问题应该已经在 WeCase 0.06 Beta 5 中解决。
+另外，已知在 [ArchLinux](https://www.archlinux.org/) 上，Qt 4 / PyQt 4 的实用工具按照 ArchLinux 的 [Qt 4 / Qt 5 并行原则](https://wiki.archlinux.org/index.php/Qt#Installation)，都被增加了 `qt4` 的后缀，导致 WeCase 0.06 Beta 4 无法正常编译。该问题应该已经在 WeCase 0.06 Beta 5 中解决；而 openSUSE 的 uic 工具叫做 `py3uic4`，程序无法正确检测，这也在 WeCase 0.06 Beta8 中解决。
 
+如果你的 lrelease, pyuic 或 pyrcc 工具名称不同，参见下文进行特别指定。
 
 # 主程序
 
@@ -50,6 +48,18 @@ WeCase 是一个纯 Python 程序，没有包括任何的 C 代码或其它静�
 
 由于平台采用的 Autotools 版本参差不齐，我们后退取舍，使用 Autotools 1.11 (aclocal 1.11 / automake 1.11)，如果此版本对于你的发行版来说太旧，可以对其进行 `autoreconf` 的处理，以便生成新的 Autotools 文件和脚本，代码树内已经备有一个 `./bootstrap.sh` 专门用来做这个。
 
+## 特别指定程序路径
+
+`./confiruge` 允许用四个 Shell 环境变量指定某些程序路径
+
+    Some influential environment variables:
+      PYTHON      the Python interpreter
+      LRELEASE    the Qt4 Linguist compiler
+      PYUIC4      the PyQt4 UI compiler
+      PYRCC4      the PyQt4 resource compiler
+
+如果你的系统中，以上程序的路径或名称不能被自动识别，可手工指定。路径**应为程序的绝对路径**。
+
 ## 请留意附加配置选项，设置 `pkgprovider`
 
 配置程序时，所有 Autotools 提供的 `./configure` 标准附加选项都可以使用。WeCase 还提供了几个额外的选项，供发行版开发者使用。
@@ -62,6 +72,6 @@ WeCase 是一个纯 Python 程序，没有包括任何的 C 代码或其它静�
 
 打包者可以参考 *gentoo-zh* 源对于 WeCase 的 ebuild 稳定版构建脚本。
 
-* [net-misc/WeCase](https://github.com/microcai/gentoo-zh/blob/master/net-misc/WeCase/WeCase-0.06_beta7.ebuild)
-* [dev-python/sinaweibopy3](https://github.com/microcai/gentoo-zh/blob/master/dev-python/sinaweibopy3/sinaweibopy3-1.1.3.ebuild)
+* [net-misc/WeCase](https://github.com/microcai/gentoo-zh/blob/master/net-misc/WeCase/WeCase-0.06_beta8.ebuild)
+* [dev-python/sinaweibopy3](https://github.com/microcai/gentoo-zh/blob/master/dev-python/rpweibo/rpweibo-0.0.1.ebuild)
 * [dev-python/notify2](https://github.com/microcai/gentoo-zh/blob/master/dev-python/notify2/notify2-0.3-r1.ebuild)
