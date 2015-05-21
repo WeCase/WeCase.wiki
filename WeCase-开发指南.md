@@ -55,7 +55,7 @@ QPushButton *userClearButton = new QPushButton(this);
 # vim: tabstop=8 expandtab shiftwidth=4 softtabstop=4
 
 # WeCase -- Linux Sina Weibo Client
-# Copyright (C) 2013, 2014 The WeCase Developers.
+# Copyright (C) 2013, 2014, 2015 The WeCase Developers.
 # License: GPL v3 or later.
 
 
